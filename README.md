@@ -1,5 +1,9 @@
 # One-Liner Laughs — the smart bulb
 
+[![make.fun · u-bigdih-one-liner-laughs-a-beginner-s-joke-bounty-4c104260](https://make.fun/badge/u-bigdih-one-liner-laughs-a-beginner-s-joke-bounty-4c104260.svg)](https://make.fun/bounty/u-bigdih-one-liner-laughs-a-beginner-s-joke-bounty-4c104260?utm_source=github&utm_medium=readme&utm_campaign=u-bigdih-one-liner-laughs-a-beginner-s-joke-bounty-4c104260)
+[![rank](https://make.fun/badge/u-bigdih-one-liner-laughs-a-beginner-s-joke-bounty-4c104260/usb-star001/one-liner-laughs/rank.svg)](https://make.fun/bounty/u-bigdih-one-liner-laughs-a-beginner-s-joke-bounty-4c104260/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bigdih-one-liner-laughs-a-beginner-s-joke-bounty-4c104260)
+[![reward](https://make.fun/badge/u-bigdih-one-liner-laughs-a-beginner-s-joke-bounty-4c104260/usb-star001/one-liner-laughs/reward.svg)](https://make.fun/bounty/u-bigdih-one-liner-laughs-a-beginner-s-joke-bounty-4c104260?utm_source=github&utm_medium=readme&utm_campaign=u-bigdih-one-liner-laughs-a-beginner-s-joke-bounty-4c104260)
+
 [![Last commit](https://img.shields.io/github/last-commit/usb-star001/one-liner-laughs)](https://github.com/usb-star001/one-liner-laughs/commits/main)
 [![Repo size](https://img.shields.io/github/repo-size/usb-star001/one-liner-laughs)](https://github.com/usb-star001/one-liner-laughs)
 [![License](https://img.shields.io/github/license/usb-star001/one-liner-laughs)](LICENSE)
